@@ -1,18 +1,17 @@
 # 
-<img width="1278" height="762" alt="docker-slave-2" src="https://github.com/user-attachments/assets/31dfcab2-fd63-467e-8da4-565e2d7cd511" />
-<img width="1306" height="72" alt="docker-slave-3" src="https://github.com/user-attachments/assets/868d4b65-8944-4d70-b6a3-11b2e819e8dc" />
-<img width="1272" height="697" alt="docker-slave-4" src="https://github.com/user-attachments/assets/8b9e5eae-3716-4d85-9484-4ed579cc8a31" />
-<img width="1247" height="562" alt="docker-slave-5" src="https://github.com/user-attachments/assets/9c030e8b-1d5b-4e54-bf39-4f37a4a7292b" />
-<img width="1253" height="603" alt="docker-slave-6" src="https://github.com/user-attachments/assets/49437711-f817-4593-b2cc-2918f0e6ce9a" />
-<img width="1748" height="438" alt="docker-slave-7" src="https://github.com/user-attachments/assets/f66938d2-0e02-4962-b5c9-9f7854984b2a" />
-<img width="1590" height="818" alt="docker-slave-8" src="https://github.com/user-attachments/assets/5f2aa15d-a151-41e0-a882-79eca97d8265" />
-<img width="1301" height="351" alt="docker-slave-9" src="https://github.com/user-attachments/assets/4de1f0a7-030e-4c14-a3b2-1a6bd45cfb65" />
-<img width="1372" height="267" alt="docker-slave-10" src="https://github.com/user-attachments/assets/5d76671d-59d6-40e9-abbf-c444953787d3" />
-<img width="822" height="592" alt="docker-slave-11" src="https://github.com/user-attachments/assets/7b0286d6-e497-4f90-b563-6fa117d8a6b5" />
-<img width="1316" height="210" alt="docker-slave-12" src="https://github.com/user-attachments/assets/cecd7b06-e923-41ff-a3cd-b2221a005405" />
-<img width="1130" height="277" alt="docker-slave-13" src="https://github.com/user-attachments/assets/86798db7-2d10-4f7c-a7de-93ee5d0b9554" />
-<img width="1903" height="427" alt="docker-slave-14" src="https://github.com/user-attachments/assets/7ad9d208-73af-4f6c-8bf9-ac1edb9c067a" />
-<img width="1108" height="482" alt="docker-slave-1" src="https://github.com/user-attachments/assets/705ad4d1-03d2-411e-ba19-15c742f9ead0" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ### Step 1 - Instance creation
 
@@ -92,9 +91,9 @@ CMD ["/usr/sbin/sshd", "-D"]
 ### Step 5 - Configure credentials
 
 - Add ssh credeatials click on _**Manage Jenkins**_ > _**Credentials**_
-  ![credentials](docker-slave-7.png)
+<img width="1748" height="438" alt="docker-slave-7" src="https://github.com/user-attachments/assets/f66938d2-0e02-4962-b5c9-9f7854984b2a" />
 - Click on _**System**_ > _**Global credentials (unrestricted)**_ > _**Add credentials**_. Below page will apprear
-  ![new credentials](docker-slave-8.png)
+<img width="1590" height="818" alt="docker-slave-8" src="https://github.com/user-attachments/assets/5f2aa15d-a151-41e0-a882-79eca97d8265" />
 - Select kind username with password. Enter username and password of your choice here I have entered username as _**jenkins**_ and password as well _**jenkins**_, as I have mentioned same in Dockerfile configuration in _**Step 3**_
 - Click on save
 
@@ -102,35 +101,46 @@ CMD ["/usr/sbin/sshd", "-D"]
 
 - Click on _**Manage Jenkins > Clouds > New Cloud**_.
   Below page will display
+<img width="1108" height="482" alt="docker-slave-1" src="https://github.com/user-attachments/assets/705ad4d1-03d2-411e-ba19-15c742f9ead0" />
 
-  ![New cloud](docker-slave-1.png)
 
 - Enter cloud name and select Docker and click on Create
 - On next page enter docker cloud details like below
-  ![Docker cloud details](docker-slave-2.png)
+<img width="1278" height="762" alt="docker-slave-2" src="https://github.com/user-attachments/assets/31dfcab2-fd63-467e-8da4-565e2d7cd511" />
+
 - Click test connection to check connectivity with docker host. Successful connection will show output like below.
-  ![test connectivity](docker-slave-3.png)
+<img width="1306" height="72" alt="docker-slave-3" src="https://github.com/user-attachments/assets/868d4b65-8944-4d70-b6a3-11b2e819e8dc" />
+
 - Scroll down and click on Docker agent tenplate
-  ![docker agent template](docker-slave-4.png)
+<img width="1272" height="697" alt="docker-slave-4" src="https://github.com/user-attachments/assets/8b9e5eae-3716-4d85-9484-4ed579cc8a31" />
+
 - Enter Details as per given screenshot, Label and name can be same to avoide confusion.
 - We will require label details while configurng pipeline.
 - Enter name of docker image which we created in _**Step 3**_
 - Enter remote file system root and connection method as per screenshot
-  ![remote fs](docker-slave-5.png)
+<img width="1247" height="562" alt="docker-slave-5" src="https://github.com/user-attachments/assets/9c030e8b-1d5b-4e54-bf39-4f37a4a7292b" />
+
 - Configure Connect method as below. Select SSh credentials we have created in _**Step 5**_
-  ![connect method](docker-slave-6.png)
+<img width="1253" height="603" alt="docker-slave-6" src="https://github.com/user-attachments/assets/49437711-f817-4593-b2cc-2918f0e6ce9a" />
+
 - Click on save
 
 ### Step 7 - Run sample pipeline
 
 - Create a freestyle job
-  ![create a job](docker-slave-9.png)
+<img width="1301" height="351" alt="docker-slave-9" src="https://github.com/user-attachments/assets/4de1f0a7-030e-4c14-a3b2-1a6bd45cfb65" />
+
 - Check Restrict where this project can be run check box and enter _**Docker agent template**_ name we created in Step 6
-  ![check box](docker-slave-10.png)
+<img width="1372" height="267" alt="docker-slave-10" src="https://github.com/user-attachments/assets/5d76671d-59d6-40e9-abbf-c444953787d3" />
+
 - Scroll down till build steps and select execute shell
-  ![build step](docker-slave-11.png)
-  ![execute shell](docker-slave-12.png)
+<img width="822" height="592" alt="docker-slave-11" src="https://github.com/user-attachments/assets/7b0286d6-e497-4f90-b563-6fa117d8a6b5" />
+
+<img width="1316" height="210" alt="docker-slave-12" src="https://github.com/user-attachments/assets/cecd7b06-e923-41ff-a3cd-b2221a005405" />
+
 - Save the configuration and click on Build Now
-  ![build now](docker-slave-13.png)
+<img width="1130" height="277" alt="docker-slave-13" src="https://github.com/user-attachments/assets/86798db7-2d10-4f7c-a7de-93ee5d0b9554" />
+
 - Console output will be similer to below image
-  ![console output](docker-slave-14.png)
+<img width="1903" height="427" alt="docker-slave-14" src="https://github.com/user-attachments/assets/7ad9d208-73af-4f6c-8bf9-ac1edb9c067a" />
+
